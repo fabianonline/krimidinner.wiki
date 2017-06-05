@@ -1,5 +1,3 @@
-# Story
-
 **Dieses Wiki enthält viele Infos und Ideen zur Story. Wenn du dieses Krimidinner (irgendwann mal) spielen möchtest, lies bitte NICHT weiter.**
 
 Die Charaktere trafen im Laufe des Freitags am Ferienhaus ein.

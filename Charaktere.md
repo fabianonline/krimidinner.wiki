@@ -1,6 +1,4 @@
-# Charaktere
-
-Mitt-30er, waren im Uni-Wohnheim in die gleiche WG eingeteilt gewesen, Reunion der Clique. 
+Mitt-30er, waren im Uni-Wohnheim in die gleiche WG eingeteilt gewesen, Reunion der Clique.
 
 Ort ist ein Ferienhaus in einem Ferienpark.
 
