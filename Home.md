@@ -4,4 +4,4 @@
 
 * Bestandteile (was braucht man alles zum spielen)
 * [Charaktere](Charaktere) (Allgemeines Wissen, Spezielles Wissen)
-* Story
+* [Story](Story)
