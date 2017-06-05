@@ -5,3 +5,4 @@
 * Bestandteile (was braucht man alles zum spielen)
 * [Charaktere](Charaktere) (Allgemeines Wissen, Spezielles Wissen)
 * [Story](Story)
+* [ToDos](Todo) (Was muss noch überlegt / beachtet werden?)
